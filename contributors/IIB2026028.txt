@@ -1,0 +1,9 @@
+Name: Jay katariya
+College: IIITA
+Roll Number: IIB2026028
+Branch: IT-BI
+Year: 2026 - 2030
+GitHub Username: winbycode-git
+Go Version: go version go1.27.5 windows/386
+Track I'm Interested In: AI/ML , CYBERSECURITY, CP, APP DEV
+One Line About Yourself: I am a Fresher at IIITA . EVERY DAY LEARN SOMETHING NEW. Thank you!!

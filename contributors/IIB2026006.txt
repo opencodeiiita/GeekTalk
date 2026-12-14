@@ -1,0 +1,9 @@
+Name:Vivek sharma
+College:IIIT allahabad
+Roll Number: IIB2026006
+Branch:IT-BI
+Year:1st YEAR
+GitHub Username:vynx02007-spec
+Go Version: go1.27.5 windows/amd64
+Track I'm Interested In: WEB DEV
+One Line About Yourself: I am exploring web dev.

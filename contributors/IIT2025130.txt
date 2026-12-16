@@ -1,0 +1,9 @@
+﻿Name: Aditya Das
+College: IIIT Allahabad
+Roll Number: IIT2025130
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: dasdev07
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: B.Tech IT sophomore at IIIT Allahabad interested in cryptography, systems programming, and backend engineering.

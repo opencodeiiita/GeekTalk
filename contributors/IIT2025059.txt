@@ -1,0 +1,9 @@
+Name: Aditya Gupta
+College: IIIT Allahabad
+Roll Number: IIT2025059
+Branch: Information Technology
+Year: 2nd Year
+GitHub Username: AdityaAir
+Go Version: go1.27.5
+Track I'm Interested In: Backend Development
+One Line About Yourself: I enjoy competitive programming and spend most of my time coding in C++.

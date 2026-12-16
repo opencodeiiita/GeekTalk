@@ -1,0 +1,9 @@
+Name: Lalit Kumar Singh
+College: BMS College of Engineering & Management, Bengaluru
+Roll Number: 18
+Branch: AI/ML
+Year: 2nd
+GitHub Username: lalit71718-bit
+Go Version: go1.27.5
+Track I'm Interested In: Backend, AI/ml, Agentic AI, Voice Model development
+One Line About Yourself: I am aspiring fullstack software developer. 

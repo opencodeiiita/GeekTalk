@@ -1,0 +1,9 @@
+Name: Yug Singh
+College: MNNIT Allahabad
+Roll Number: 20263325
+Branch: CSE
+Year: 1st Year
+GitHub Username: yugkartik007
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: Crypto
+One Line About Yourself: I am working on myself and trying to become better every day.

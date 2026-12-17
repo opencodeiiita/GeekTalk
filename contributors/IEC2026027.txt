@@ -1,0 +1,9 @@
+Name: Naman Agrawal
+College: IIIT Allahabad
+Roll Number: IEC2026027
+Branch: ECE
+Year: 1st
+GitHub Username: iec-bits
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: First-year ECE undergrad into competitive programming, curious about how systems actually work

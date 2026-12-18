@@ -1,0 +1,9 @@
+Name: Hritika Singh
+College: IIIT Allahabad
+Roll Number: IIT2026141
+Branch:IT
+Year:first
+GitHub Username:hritikaaaaa
+Go Version: go version go1.27.5 darwin/arm64
+Track I'm Interested In: TUI
+One Line About Yourself: somewhere between figuring it out and figuring myself out :>

@@ -1,0 +1,8 @@
+Name: Sameer Gera
+College: IIIT Allahabad
+Roll Number: IIT2025272                                                                                                                  Branch: IT
+Year: 2025-2029
+GitHub Username: sameergera-pro
+Go Version: go version go1.23.4 darwin/arm64
+Track I'm Interested In: Testing
+One Line About Yourself: Interested in programming, problem solving and open-source development.

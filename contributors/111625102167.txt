@@ -1,0 +1,9 @@
+Name: Raghul Jaganathan
+College: R.M.K. College of Engineering and Technology
+Roll Number: 111625102167
+Branch: Computer Science and Engineering
+Year: 2nd Year
+GitHub Username: raghul-2403
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: Networking and backend development
+One Line About Yourself: I joined OpenCode '26 to contribute to open source and learn how teams structure and review projects.

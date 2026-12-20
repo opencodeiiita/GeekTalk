@@ -1,0 +1,9 @@
+Name: Saurav Kumar Singh
+College: KIIT
+Roll Number: 25051917
+Branch: Computer Science and Engineering
+Year: 2nd
+GitHub Username: sauravkrsingh19
+Go Version: go version go1.23.4 linux/amd64
+Track I'm Interested In: P2P
+One Line About Yourself: B.Tech CSE student at KIIT exploring open source and distributed systems through OpenCode'26.

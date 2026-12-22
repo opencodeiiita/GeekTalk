@@ -1,0 +1,10 @@
+version: "2"
+
+linters:
+  exclusions:
+    rules:
+      # Scaffolded in cmd/geektalk/root.go for upcoming CLI subcommands (#25).
+      - path: cmd/geektalk/root\.go
+        linters:
+          - unused
+        text: "appConfig"

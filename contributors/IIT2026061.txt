@@ -1,0 +1,10 @@
+Name: Shivansh Singh
+College: IIIT - A
+Roll Number: IIT2026061
+Branch: IT
+Year: 1st
+GitHub Username: 0x-code-ss
+Go Version: go version go1.23.6 linux/amd64
+Track I'm Interested In: Crypto
+One Line About Yourself: Just A fresher interested in exploring crypto , and open-source development
+ 

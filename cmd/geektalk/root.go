@@ -15,10 +15,6 @@ var (
 	configPath string
 	dataDir    string
 	logLevel   string
-
-	// appConfig holds the final configuration after loading
-	// the config file and applying command-line overrides.
-	appConfig config.Config
 )
 
 // newRootCmd creates the root GeekTalk command.
@@ -70,8 +66,6 @@ func newRootCmd() *cobra.Command {
 
 		// Make this the application's default logger.
 		slog.SetDefault(logger)
-
-		appConfig = cfg
 
 		return nil
 	}

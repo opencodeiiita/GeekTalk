@@ -1,0 +1,9 @@
+Name: Krishan Chandr Bishnoi
+College: IIIT Allahabad 
+Roll Number: IEC2026131
+Branch: ECE
+Year: 1st
+GitHub Username: krishann-bishnoi
+Go Version: go version go1.27.5 linux/amd64
+Track I'm Interested In: Track of getting better?
+One Line About Yourself: Can ask 'How are you?'

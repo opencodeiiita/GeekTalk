@@ -1,0 +1,9 @@
+Name: Aarav Shah
+College: IIIT Allahabad
+Roll Number: IIT2025002
+Branch: IT
+Year: Second
+GitHub Username: Aarav471471
+Go Version: go version go1.27.5 windows/amd64
+Track I'm Interested In: TUI
+One Line About Yourself: I enjoy learning programming and contributing to open-source projects.

@@ -1,0 +1,9 @@
+Name: Riddhi Lahoti
+College:KLH University
+Roll Number: 2510040078
+Branch: ECE
+Year: 2nd Year
+GitHub Username: riddhilahoti-12
+Go Version: go1.27.5 windows/amd64
+Track I'm Interested In: Testing
+One Line About Yourself: I am a ECE student interested in AI/ML and open-source development.

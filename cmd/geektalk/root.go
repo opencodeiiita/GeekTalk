@@ -1,9 +1,10 @@
 package main
 
 import (
+	"context"
+	"errors"
 	"fmt"
 	"log/slog"
-	"os"
 	"path/filepath"
 	"strings"
 
@@ -11,15 +12,35 @@ import (
 	"github.com/spf13/cobra"
 )
 
-var (
-	configPath string
-	dataDir    string
-	logLevel   string
-)
+// appState is the resolved configuration shared with every subcommand. It is
+// stored on the command context by the root command's PersistentPreRunE so that
+// no package-level flag variables are needed and repeated newRootCmd calls in
+// tests stay independent.
+type appState struct {
+	Config config.Config
+}
+
+// appStateKey is the context key used to carry appState down the command tree.
+type appStateKey struct{}
+
+// stateFrom returns the resolved application state attached to cmd.
+func stateFrom(cmd *cobra.Command) (appState, error) {
+	state, ok := cmd.Context().Value(appStateKey{}).(appState)
+	if !ok {
+		return appState{}, errors.New("geektalk: configuration was not initialised")
+	}
+	return state, nil
+}
 
 // newRootCmd creates the root GeekTalk command.
 func newRootCmd() *cobra.Command {
 	defaults := config.Default()
+
+	var (
+		configPath string
+		dataDir    string
+		logLevel   string
+	)
 
 	rootCmd := &cobra.Command{
 		Use:           "geektalk",
@@ -40,11 +61,11 @@ func newRootCmd() *cobra.Command {
 		}
 
 		// Explicit CLI flags take priority over config values.
-		if rootCmd.PersistentFlags().Changed("data-dir") {
+		if cmd.Flags().Changed("data-dir") {
 			cfg.DataDir = dataDir
 		}
 
-		if rootCmd.PersistentFlags().Changed("log-level") {
+		if cmd.Flags().Changed("log-level") {
 			cfg.LogLevel = logLevel
 		}
 
@@ -57,7 +78,7 @@ func newRootCmd() *cobra.Command {
 		// Create a text logger that writes to stderr.
 		logger := slog.New(
 			slog.NewTextHandler(
-				os.Stderr,
+				cmd.ErrOrStderr(),
 				&slog.HandlerOptions{
 					Level: level,
 				},
@@ -66,6 +87,9 @@ func newRootCmd() *cobra.Command {
 
 		// Make this the application's default logger.
 		slog.SetDefault(logger)
+
+		// Hand the resolved configuration to the subcommands.
+		cmd.SetContext(context.WithValue(cmd.Context(), appStateKey{}, appState{Config: cfg}))
 
 		return nil
 	}
@@ -91,6 +115,8 @@ func newRootCmd() *cobra.Command {
 		defaults.LogLevel,
 		"Logging level (debug, info, warn, error)",
 	)
+
+	rootCmd.AddCommand(newIdentityCmd())
 
 	addStubCommands(rootCmd)
 

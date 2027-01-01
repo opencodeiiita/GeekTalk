@@ -20,7 +20,6 @@ func newStubCommand(name, description string) *cobra.Command {
 // addStubCommands registers all placeholder commands.
 func addStubCommands(rootCmd *cobra.Command) {
 	rootCmd.AddCommand(
-		newStubCommand("identity", "Manage your GeekTalk identity."),
 		newStubCommand("start", "Start the GeekTalk node."),
 		newStubCommand("chat", "Start an interactive chat."),
 		newStubCommand("dm", "Send a direct message."),
